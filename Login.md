@@ -1,4 +1,4 @@
-# Login and accounts
+# Login
 
 `gphoto` signs in the way the Google Photos Android app does: it registers a device, exchanges a browser `oauth_token` for a master token, and stores that master token. Everything after login runs on the stored credentials.
 

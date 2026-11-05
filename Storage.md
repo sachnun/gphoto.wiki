@@ -1,4 +1,4 @@
-# Storage and quota
+# Storage
 
 ## Two kinds of entry
 

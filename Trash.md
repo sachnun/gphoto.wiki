@@ -1,4 +1,4 @@
-# Trash and deletion
+# Trash
 
 ```bash
 gphoto trash <subcommand>

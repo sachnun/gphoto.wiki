@@ -1,4 +1,4 @@
-# CLI reference
+# Commands
 
 Generated from `gphoto --help` and each subcommand's `--help` on version `0.1.0`. Run `gphoto <command> --help` for the same text on your installed version.
 

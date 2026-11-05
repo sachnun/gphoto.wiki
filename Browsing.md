@@ -1,4 +1,4 @@
-# Browsing and downloading
+# Browsing
 
 All three commands read the whole library first, so `ls`, `watch`, and `download` accept the same `<target>` forms.
 
