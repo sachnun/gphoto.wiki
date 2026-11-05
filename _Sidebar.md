@@ -1,6 +1,5 @@
 **gphoto**
 
-- [Home](Home)
 - [Installation](Installation)
 - [Login and accounts](Login-and-Accounts)
 - [Uploading](Uploading)
