@@ -1,6 +1,6 @@
 # Configuration
 
-## Files and directories
+## Files
 
 | Path | Purpose |
 |---|---|
@@ -16,7 +16,7 @@ GP_CONFIG_DIR=/tmp/gphoto-test gphoto whoami
 
 This is what the test suite uses to stay away from real credentials.
 
-## Environment variables
+## Environment
 
 | Variable | Read by | Effect |
 |---|---|---|
@@ -49,7 +49,7 @@ gphoto upload ./x/ --timeout 600
 
 The value is in seconds and applies to API calls; file transfers use at least 600 seconds. Other commands use a fixed 120-second timeout, and the checkin and token exchange steps use 60 seconds.
 
-## JSON output
+## JSON
 
 | Command | Flag | Shape |
 |---|---|---|

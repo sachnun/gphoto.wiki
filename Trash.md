@@ -12,7 +12,7 @@ gphoto trash          # same as trash ls
 | `restore` | Bring trashed items back |
 | `rm` | Delete permanently |
 
-## List the trash
+## List
 
 ```bash
 gphoto trash ls
@@ -27,7 +27,7 @@ old.png   512 B  2026-01-01T00:00  JzLxKo8Y0nzw-njvQQkb-hzOyc4
 
 An empty trash prints `trash is empty`. `gphoto ls --trash` lists the same items using the regular item table.
 
-## Move to trash
+## Add
 
 ```bash
 gphoto trash add old.png
@@ -63,7 +63,7 @@ gphoto trash restore "Aho Girl"
 
 Restore also works by dedup key, so one target brings back every copy of that file, including album entries. Album counts return to their previous values.
 
-## Delete permanently
+## Remove
 
 ```bash
 gphoto trash rm old.png --yes
@@ -73,7 +73,7 @@ Only items that are already in the trash are matched; live items are ignored and
 
 Permanent deletion frees the storage the file used. Google keeps trashed photos for 60 days and counts them against your storage until then, so `trash rm` is the way to reclaim space immediately.
 
-## Safety summary
+## Safety
 
 | Action | Needs `--yes` | Scope |
 |---|---|---|

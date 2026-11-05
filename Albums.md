@@ -15,7 +15,7 @@ gphoto album          # same as album ls
 | `rename` | Rename an album |
 | `rm` | Trash every member of the album |
 
-## List albums
+## List
 
 ```bash
 gphoto album ls
@@ -30,7 +30,7 @@ BanG Dream!  39     AF1QipPK1sDB_XhN7sduXcWtCoShbpBIOkMjB4rcW_09
 
 `items` is the count reported by Google. When an album is large the library state may not contain every member entry, so the count can be higher than the rows `watch` prints for that album.
 
-## Create an album
+## Create
 
 ```bash
 gphoto album create "Aho Girl" ./season/
@@ -46,7 +46,7 @@ skipped not in library: 13.mkv
 
 Uploading with `--album` is usually simpler, because it creates the album as part of the upload.
 
-## Add to an album
+## Add
 
 ```bash
 gphoto album add AF1Qip… ./season/ -r
@@ -54,7 +54,7 @@ gphoto album add AF1Qip… ./season/ -r
 
 Same matching rules as `create`: files are looked up by name, and only library items are added. Use this when the album already exists, or use `gphoto upload --album-id AF1Qip…` to upload and add in one step.
 
-## Rename an album
+## Rename
 
 ```bash
 gphoto album rename AF1Qip… "Aho Girl Season 1"
@@ -62,7 +62,7 @@ gphoto album rename AF1Qip… "Aho Girl Season 1"
 
 Everything after the album key is joined into the new title, so quoting is optional but safer.
 
-## Empty an album
+## Empty
 
 ```bash
 gphoto album rm AF1Qip… --yes
@@ -81,7 +81,7 @@ Deleting the album container is not exposed by the mobile API. After emptying it
 
 `--yes` is mandatory; without it the command refuses and prints the confirmation message.
 
-## Album keys
+## Keys
 
 Album keys look like `AF1Qip…` and come from:
 
@@ -93,7 +93,7 @@ gphoto album ls --json | jq -r '.[] | "\(.title)\t\(.albumKey)"'
 
 `watch` and `download` also accept the album title, but `album add`, `album rename`, and `album rm` need the key.
 
-## Where album membership shows up
+## Membership
 
 `gphoto ls` prints the album title in the `album` column and `library` for canonical items:
 
@@ -106,7 +106,7 @@ video  clip.mp4    17.8MB  1920x1080   0      Aho Girl
 
 Both rows share a `dedupKey`. Trashing one by name trashes both, which is why `trash add` warns about album copies.
 
-## Which commands take a key and which take a title
+## Keys and titles
 
 | Command | Accepts |
 |---|---|

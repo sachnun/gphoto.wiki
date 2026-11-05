@@ -13,7 +13,7 @@ gphoto upload <path…> [options]
 
 Other files are ignored. Passing a single unsupported file fails with `not a supported media file`.
 
-## Basic use
+## Usage
 
 ```bash
 gphoto upload photo.jpg
@@ -25,7 +25,7 @@ Each file is hashed with SHA-1 and checked against the library first. Files that
 
 Empty files fail before the network is touched. `--delete-from-host` removes the local file after a successful upload, including skipped files.
 
-## Quality profiles
+## Quality
 
 | Mode | Flag | Stored as | Storage quota |
 |---|---|---|---|
@@ -68,7 +68,7 @@ gphoto upload ./x/ --filter jpg --ignore-case --exclude
 
 The filter runs on the full path, not just the file name. `--exclude` without `--filter` does nothing.
 
-## Parallel uploads and timeouts
+## Parallelism
 
 ```bash
 gphoto upload ./x/ -r --threads 4
@@ -82,7 +82,7 @@ gphoto upload ./x/ --timeout 600
 
 Higher thread counts help with many small files. Uploading a single large video does not get faster.
 
-## Progress output
+## Progress
 
 On a terminal, `gphoto upload` prints a progress bar and finishes with a summary table:
 
@@ -98,7 +98,7 @@ elapsed   6.4s
 
 The command exits with status 1 if any file failed, after listing the failures.
 
-## JSON mode
+## JSON
 
 ```bash
 gphoto upload ./x/ -r --json > result.json 2> progress.ndjson
@@ -142,7 +142,7 @@ gphoto upload ./phone-dump/ -r --delete-from-host
 gphoto upload ./x/ -r --json 2>/dev/null | jq -r '.[] | select(.error) | .fileName'
 ```
 
-## What happens on failure
+## Failures
 
 | Situation | Result |
 |---|---|

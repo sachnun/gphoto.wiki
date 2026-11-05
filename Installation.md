@@ -2,7 +2,7 @@
 
 `gphoto` needs [Bun](https://bun.sh) 1.1 or newer. It is not published on npm: the `gphoto` package in the npm registry is an unrelated project, so install from GitHub.
 
-## Global install
+## Install
 
 ```bash
 bun install -g github:sachnun/gphoto
@@ -14,14 +14,14 @@ Pin a release with a tag:
 bun install -g github:sachnun/gphoto#v0.1.0
 ```
 
-## Run without installing
+## Run
 
 ```bash
 bunx -p github:sachnun/gphoto gphoto --help
 bunx -p github:sachnun/gphoto gphoto login
 ```
 
-## From source
+## Source
 
 ```bash
 git clone https://github.com/sachnun/gphoto
@@ -32,7 +32,7 @@ bun run dev --help
 
 `bun run dev` maps to `bun run src/main.ts`, so any command works: `bun run dev ls --videos`.
 
-## After installing
+## Setup
 
 ```bash
 gphoto --version   # prints the package version
@@ -46,7 +46,7 @@ If `gphoto` is not found, add Bun's global bin directory to `PATH`:
 export PATH="$HOME/.bun/bin:$PATH"
 ```
 
-## Updating
+## Update
 
 ```bash
 bun install -g github:sachnun/gphoto

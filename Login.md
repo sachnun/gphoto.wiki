@@ -2,7 +2,7 @@
 
 `gphoto` signs in the way the Google Photos Android app does: it registers a device, exchanges a browser `oauth_token` for a master token, and stores that master token. Everything after login runs on the stored credentials.
 
-## Interactive login
+## Interactive
 
 ```bash
 gphoto login
@@ -25,7 +25,7 @@ Paste the raw value, a `oauth_token=…` line, or a whole auth data string. `gph
 
 Each `oauth_token` works only once. If the exchange fails with `BadAuthentication`, request a fresh cookie and run `gphoto login` again.
 
-## Non-interactive login
+## Non-interactive
 
 ```bash
 gphoto login --email you@gmail.com --oauth-token '<cookie>'
@@ -43,7 +43,7 @@ gphoto login --auth-data 'androidId=…&app=com.google.android.apps.photos&…&E
 
 `--cookies` needs `--email`. An exported jar can come from a browser extension or from `curl --cookie-jar`.
 
-## Environment variables
+## Environment
 
 | Variable | Used by | Meaning |
 |---|---|---|
@@ -61,7 +61,7 @@ gphoto login
 
 A `.env` file in the current directory works too, because Bun loads it automatically.
 
-## What gets stored
+## Stored data
 
 `gphoto login` verifies the credentials against Google before saving anything. The profile goes to `~/.config/gphoto/config.json` with mode `600`:
 
@@ -81,7 +81,7 @@ A `.env` file in the current directory works too, because Bun loads it automatic
 
 The file holds a master token that grants account access. Treat it like a password.
 
-## Multiple accounts
+## Accounts
 
 Each `gphoto login` makes that account active and keeps the previous profiles. To switch, log in again with the other account. To remove one:
 
@@ -96,7 +96,7 @@ If profiles remain after logout, the first one becomes active. Per-command overr
 gphoto ls --auth-data "$(grep -o 'androidId=.*' other-account.txt)"
 ```
 
-## Credential resolution order
+## Resolution order
 
 Every command resolves credentials in this order:
 

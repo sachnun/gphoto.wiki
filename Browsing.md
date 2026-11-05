@@ -10,7 +10,7 @@ A `<target>` is:
 
 `watch` falls back to a case-insensitive substring match on the file name when nothing exact matches, so `gphoto watch muse` finds `muse-test-upload.png`. `download` and `trash` need an exact match.
 
-## Listing items
+## Items
 
 ```bash
 gphoto ls
@@ -50,7 +50,7 @@ The footer summarises the full result set, not just the printed rows:
 
 `ls --albums` prints `album`, `items`, and `key`. The key is what `album` and `--album-id` expect.
 
-## Listing albums
+## Albums
 
 ```bash
 gphoto album ls
@@ -59,7 +59,7 @@ gphoto album ls --json
 
 This is the same data as `ls --albums` without the item filters, and it always lists every album.
 
-## Direct links
+## Links
 
 ```bash
 gphoto watch "Aho Girl"
@@ -96,7 +96,7 @@ Facts about these links:
 
 `watch --json` prints album members as `{ fileName, mediaKey }` and a single item as the full item object plus `downloadUrls`.
 
-## Downloading
+## Download
 
 ```bash
 gphoto download "Aho Girl" --out ./Aho\ Girl
@@ -113,7 +113,7 @@ Files keep their library file name. An album download sorts members by file name
 
 Downloads are resumable in a cheap way: if a file already exists and the server reports a matching `Content-Length`, the file is left alone and `exists` is printed. Delete the file to force a fresh copy.
 
-## JSON output
+## JSON
 
 ```bash
 gphoto ls --json | jq -r '.[].fileName'
@@ -124,7 +124,7 @@ gphoto watch "Aho Girl" --json | jq -r '.[].mediaKey'
 
 `ls --json` respects `--limit` and `--all`, so add `--all` when you want the whole library.
 
-## Item fields in JSON
+## Fields
 
 | Field | Type | Notes |
 |---|---|---|
